@@ -12,3 +12,4 @@ This is a sample documentation template.
 | text1 | text2 | text3 |
 
 
+![](https://github.com/SubhashKJ/User-Guide-SubhashJai/blob/main/kawasaki_zx_10r.jpeg)
