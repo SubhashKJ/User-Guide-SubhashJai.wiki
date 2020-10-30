@@ -14,4 +14,4 @@ This is a sample documentation template.
 
 ![This is a Kawasaki super bike](https://github.com/SubhashKJ/User-Guide-SubhashJai/blob/main/kawasaki_zx_10r.jpeg)
 
-[subhash3719@gmail.com](mailto: jordan.stanchev@jpdocu.com)
+[subhash.kj@gmail.com](mailto:jordan.stanchev@jpdocu.com)
