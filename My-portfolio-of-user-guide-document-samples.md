@@ -1,0 +1,12 @@
+# Title of my document
+
+## Sub title
+
+This is a sample documentation template.
+
+| column 1 | column 2 | column 3 | column 4 |
+--- | --- | --- | ---
+
+| column1 | column2 | column3|
+--- | --- | --- 
+| text1 | text2 | text3 |
