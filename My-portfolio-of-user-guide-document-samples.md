@@ -12,4 +12,6 @@ This is a sample documentation template.
 | text1 | text2 | text3 |
 
 
-![](https://github.com/SubhashKJ/User-Guide-SubhashJai/blob/main/kawasaki_zx_10r.jpeg)
+![This is a Kawasaki super bike](https://github.com/SubhashKJ/User-Guide-SubhashJai/blob/main/kawasaki_zx_10r.jpeg)
+
+[subhash3719@gmail.com](mailto: jordan.stanchev@jpdocu.com)
