@@ -10,3 +10,5 @@ This is a sample documentation template.
 | column1 | column2 | column3|
 --- | --- | --- 
 | text1 | text2 | text3 |
+
+
