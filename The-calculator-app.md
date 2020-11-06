@@ -1,11 +1,12 @@
 Table of content
 
-1. 
+1. [The calculator app](#The-calculator-app)
+2. [To calculate mathematical calculation](#To-calculate-the-mathematical-calculation)
 
 
 # The calculator app 
  
- ## How to calculate the money using calculator app
+ ##  To calculate the mathematical calculation
 
     The calculator app is used to calculate the mathematical calculations.
 
@@ -28,4 +29,4 @@ Table of content
    ![Image calculator app](https://github.com/SubhashKJ/User-Guide-SubhashJai/blob/main/Screenshot_20201106_112243.jpg)
     
     
-  
+  [subhash.kj@gmail.com](mailto:jordan.stanchev@jpdocu.com)
