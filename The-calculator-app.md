@@ -20,6 +20,6 @@
     4. Tap on equal symbol, to get the result of your calculation
     
     
-
+   
     
 
