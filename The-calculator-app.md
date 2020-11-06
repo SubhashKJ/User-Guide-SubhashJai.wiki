@@ -19,6 +19,7 @@
     3. Tap on one, tap on plus, and then tap on two
     4. Tap on equal symbol, to get the result of your calculation
     
+    
 
     
 
