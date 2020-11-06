@@ -20,7 +20,7 @@
     4. Tap on equal symbol, to get the result of your calculation
     
     
-    ![Image calculator app](https://github.com/SubhashKJ/User-Guide-SubhashJai/blob/main/Screenshot_20201106_112232.jpg)
+    
     
     
     
