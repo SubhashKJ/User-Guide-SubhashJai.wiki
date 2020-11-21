@@ -1,18 +1,18 @@
 
 # **Summary**
 
-Sharing is an application, which is used to share files and folders with your users in the local area network. You can access this application in the Macbook laptop.
+Sharing application grants permission to share your files and folders with the users in the local area network. You can access this application in the Macbook laptop.
 
 ## **Detailed Overview**
+ 
+Sharing application grants permission to share:
 
-You can use the sharing application to: 
+*  files and folder
+*  computer desktop
+*  printer
+*  internet
+*  bluetooth
 
-* Share files and folder
-* Share computer desktop
-* Share printer
-* Share internet
-* Share bluetooth
-
-Using the share application, you got the privilege to share your service with a user. 
+Sharing application comes with various sharing services, which you are used to share with your users. 
 
 [subhash.kj@gmail.com](mailto:jordan.stanchev@jpdocu.com)
