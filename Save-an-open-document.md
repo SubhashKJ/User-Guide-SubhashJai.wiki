@@ -11,5 +11,6 @@ To open an existing excel document, follow the instruction below:
 
 ### Result
 the excel document saved.
-### Example MS EXcel
-[subhash.kj@gmail.com](mailto: jordan.stanchev@jpdocu.com)
+### Example
+ MS Excel
+[subhash.kj@gmail.com](mailto:jordan.stanchev@jpdocu.com)
