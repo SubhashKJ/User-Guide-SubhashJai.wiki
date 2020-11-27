@@ -10,7 +10,7 @@ To save an open excel document:
 2. Click the **office** button
 3. Click the **save** button from drop down menu
 4. Select folder in the popup **SaveAs** window
-5. Enter **file name** in the file name text box
+5. Enter **file name** in the text box
 6. Click the **save** button to save the file
 
 ### Result
