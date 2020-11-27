@@ -1,5 +1,5 @@
 
-## Task
+
 ### Summary
 You can save an existing excel document, which is already opened.
 ### Prerequisites
