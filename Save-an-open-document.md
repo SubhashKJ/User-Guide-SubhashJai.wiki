@@ -3,7 +3,7 @@
 ### Summary
 You can save an existing excel document, which is already opened.
 ### Prerequisites
-You must have an Microsoft excel in your computer.
+You must have an Microsoft excel installed in your computer.
 ### Steps
 To save an open excel document:
 1. Open the excel document
