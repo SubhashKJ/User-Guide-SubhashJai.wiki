@@ -1,7 +1,7 @@
 
 # **Summary**
 
-Sharing application grants permission to share your files and folders with the users in the local area network. You can access this application in the Macbook laptop.
+Sharing application grants permission to users to share your files and folders in the local area network. You can access this application in the Macbook laptop.
 
 ## **Detailed Overview**
  
