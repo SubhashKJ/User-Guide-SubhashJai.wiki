@@ -14,7 +14,7 @@ To save an open excel document:
 5. Click the **save** button to save the file
 
 ### Result
-the excel document saved.
+the excel document is saved.
 ### Example
  MS Excel
 
