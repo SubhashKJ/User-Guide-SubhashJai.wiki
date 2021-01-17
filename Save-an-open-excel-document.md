@@ -1,7 +1,7 @@
 
 
 ### Summary
-You can save a Microsoft Excel document, which is already opened.
+You can save an ms excel document, which is already opened.
 ### Prerequisites
 You must have Microsoft Excel installed on your computer.
 ### Steps
