@@ -7,11 +7,11 @@ Sharing application grants permission to users to share your files and folders i
  
 Sharing application grants permission to share:
 
-*  files and folder
-*  computer desktop
-*  printer
-*  internet
-*  bluetooth
+*  Files and folder
+*  Computer desktop
+*  Printer
+*  Internet
+*  Bluetooth
 
 Sharing application comes with various sharing services, which you are used to share with your users. 
 
