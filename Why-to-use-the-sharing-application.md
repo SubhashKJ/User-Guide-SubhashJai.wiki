@@ -12,6 +12,6 @@ The following sharing services are:
 *  Internet
 *  Bluetooth
 
-Sharing application comes with various sharing services, which you are used to sharing with your users. 
+Sharing application comes with various sharing services, which you are used to share with your users. 
 
 [subhash.kj@gmail.com](mailto:jordan.stanchev@jpdocu.com)
