@@ -3,7 +3,7 @@
 ### Summary
 You can save an open Microsoft excel document.
 ### Prerequisites
- Microsoft excel is part of Microsoft Office software package, so you must install Microsoft office on your computer to open an excel document.
+ Install Microsoft office.
 ### Steps
 To save an excel document:
 
